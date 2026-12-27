@@ -1,0 +1,9 @@
+# robots.txt for https://arhiplab.github.io/
+# ArhipLab — Android / Kotlin / Jetpack Compose / Linux / кибербезопасность
+# ArhipLab Diary — неофициальный Android-клиент «Моя школа» (Школьный портал Московской области, mosreg.ru)
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://arhiplab.github.io/sitemap.xml
